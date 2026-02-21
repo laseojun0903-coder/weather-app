@@ -1,0 +1,4 @@
+Streamlit
+Requests
+Pandas
+streamlit-js-eval
